@@ -25,7 +25,7 @@ _**Disclaimer: I am only including software I personally installed. Default Ubun
 | six | 1.15.0 | May 23, 2020 | Dependency for Pandas |
 | pandas | 1.0.3 | May 23, 2020 | Dataframe syntax and other data analysis utilities |
 
-## Javascript Frameworks/Libraries
+## Web Frameworks/Libraries
 
 | Framework/Library | Version | Date | Notes |
 | :---------------: | :-----: | :--: | ----- |
