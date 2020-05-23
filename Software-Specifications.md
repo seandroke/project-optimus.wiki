@@ -25,7 +25,13 @@ _**Disclaimer: I am only including software I personally installed. Default Ubun
 | six | 1.15.0 | May 23, 2020 | Dependency for Pandas |
 | pandas | 1.0.3 | May 23, 2020 | Dataframe syntax and other data analysis utilities |
 
-## Web Frameworks/Libraries
+## Java Modules
+| Module | Version | Date | Notes |
+| :---------------: | :-----: | :--: | ----- |
+| Spring | 2.3.0 | May 23, 2020 | Spring is a Java web framework. |
+| Maven | 3.6.3 | May 23, 2020 | Maven is a service provided through Apache for java dependency handling. |
+
+## Javascript Frameworks/Libraries
 
 | Framework/Library | Version | Date | Notes |
 | :---------------: | :-----: | :--: | ----- |
@@ -37,5 +43,4 @@ _**Disclaimer: I am only including software I personally installed. Default Ubun
 | Vue | 4.3.1 | May 23, 2020 | Vue Web Framework |
 | Composer | 1.10.6 | May 23, 2020 | Composer is a popular PHP utility. |
 | Laravel | 3.1 | May 23, 2020 | Laravel is a PHP web framework. |
-| Spring | 2.3.0 | May 23, 2020 | Spring is a Java web framework. |
 | Express | 4.17.1 | May 23, 2020 | Express is a JS based backend designed for quick and simple development. |
