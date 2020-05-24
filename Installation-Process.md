@@ -1,6 +1,7 @@
 ## Required Hardware
 <strong>
 1. A server or computer in addition to your personal machine
+<br />
 2. A USB flash drive with about 8GB space.
 </strong>
 
