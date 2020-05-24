@@ -44,3 +44,9 @@ _**Disclaimer: I am only including software I personally installed. Default Ubun
 | Composer | 1.10.6 | May 23, 2020 | Composer is a popular PHP utility. |
 | Laravel | 3.1 | May 23, 2020 | Laravel is a PHP web framework. |
 | Express | 4.17.1 | May 23, 2020 | Express is a JS based backend designed for quick and simple development. |
+
+## SQL Databases
+
+| Variation | Version | Date | Notes |
+| :---------------: | :-----: | :--: | ----- |
+| MySQL | 8.0 | May 23, 2020 | Basic SQL database. |
