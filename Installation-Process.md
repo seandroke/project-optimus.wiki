@@ -14,7 +14,7 @@
 
 4. Boot into your server's bios and change the boot order to boot from the USB drive. You should then be guided through the installation of Ubuntu Server.
 
-5. Given you downloaded Ubuntu server, you will not have any pre installed GUI and everything will be handled via the command line. I opted to layer a GUI on top of my Ubuntu Server and I will link instructions [https://linuxconfig.org/ubuntu-20-04-gui-installation](here).
+5. Given you downloaded Ubuntu server, you will not have any pre installed GUI and everything will be handled via the command line. I opted to layer a GUI on top of my Ubuntu Server and I will link instructions [here](https://linuxconfig.org/ubuntu-20-04-gui-installation).
 
 6. Additionally, if you did not already during installation, install openSSH. This will be the only way for you to access the machine remotely from another computer.
 
